@@ -1,0 +1,25 @@
+# Python bytecode/cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editor settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+
+# Build artifacts (not used now, but safe to ignore)
+build/
+dist/
+*.egg-info/
